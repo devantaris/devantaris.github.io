@@ -13,8 +13,8 @@
 
         body {
             font-family: 'EB Garamond', 'Georgia', serif;
-            font-size: 9pt;
-            line-height: 1.18;
+            font-size: 8.8pt;
+            line-height: 1.16;
             color: #1a1a1a;
             background: #f0f0f0;
             -webkit-print-color-adjust: exact;
@@ -27,13 +27,13 @@
             max-height: 297mm;
             margin: 0 auto;
             background: #ffffff;
-            padding: 7mm 13mm 3mm 13mm;
+            padding: 5mm 12mm 2mm 12mm;
             overflow: hidden;
         }
 
         @media print {
             body { background: #fff; }
-            .page { margin: 0; padding: 6mm 12mm 2mm 12mm; box-shadow: none; }
+            .page { margin: 0; padding: 4.5mm 11mm 2mm 11mm; box-shadow: none; }
         }
 
         @media screen {
@@ -42,51 +42,51 @@
 
         .header {
             text-align: center;
-            padding-bottom: 2.5pt;
-            border-bottom: 1.2pt solid #1a1a1a;
-            margin-bottom: 3pt;
+            padding-bottom: 2pt;
+            border-bottom: 1.1pt solid #1a1a1a;
+            margin-bottom: 2.5pt;
         }
 
         .header h1 {
             font-family: 'EB Garamond', serif;
-            font-size: 17pt;
+            font-size: 16.5pt;
             font-weight: 700;
-            letter-spacing: 2.5pt;
+            letter-spacing: 2.2pt;
             text-transform: uppercase;
             color: #111;
-            margin-bottom: 2pt;
+            margin-bottom: 1.5pt;
         }
 
         .contact-line {
             font-family: 'Inter', sans-serif;
-            font-size: 7.5pt;
+            font-size: 7.2pt;
             color: #444;
             letter-spacing: 0.2pt;
         }
 
         .contact-line a { color: #444; text-decoration: none; }
-        .contact-line .sep { margin: 0 3pt; color: #999; }
+        .contact-line .sep { margin: 0 2.5pt; color: #999; }
 
         .highlights-line {
             font-family: 'Inter', sans-serif;
-            font-size: 7.5pt;
+            font-size: 7.2pt;
             color: #555;
-            margin-top: 1.5pt;
+            margin-top: 1.2pt;
             font-weight: 500;
         }
 
-        .section { margin-bottom: 2.5pt; }
+        .section { margin-bottom: 2pt; }
 
         .section-title {
             font-family: 'EB Garamond', serif;
-            font-size: 9.5pt;
+            font-size: 9.2pt;
             font-weight: 700;
             text-transform: uppercase;
-            letter-spacing: 1.5pt;
+            letter-spacing: 1.3pt;
             color: #1a1a1a;
             border-bottom: 0.6pt solid #888;
-            padding-bottom: 1pt;
-            margin-bottom: 2.5pt;
+            padding-bottom: 0.8pt;
+            margin-bottom: 2pt;
         }
 
         .edu-row {
@@ -95,11 +95,11 @@
             align-items: baseline;
         }
 
-        .edu-school { font-weight: 600; font-size: 9.5pt; }
-        .edu-date { font-family: 'Inter', sans-serif; font-size: 8pt; color: #555; white-space: nowrap; }
-        .edu-detail { font-size: 9pt; color: #333; margin-bottom: 0.5pt; }
+        .edu-school { font-weight: 600; font-size: 9.2pt; }
+        .edu-date { font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #555; white-space: nowrap; }
+        .edu-detail { font-size: 8.8pt; color: #333; margin-bottom: 0.5pt; }
 
-        .entry { margin-bottom: 2.5pt; }
+        .entry { margin-bottom: 2pt; }
 
         .entry-header {
             display: flex;
@@ -107,11 +107,11 @@
             align-items: baseline;
         }
 
-        .entry-title { font-weight: 700; font-size: 9.5pt; }
+        .entry-title { font-weight: 700; font-size: 9.2pt; }
         .entry-title .company { font-weight: 500; }
-        .entry-date { font-family: 'Inter', sans-serif; font-size: 8pt; color: #555; white-space: nowrap; }
-        .entry-subtitle { font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #666; margin-bottom: 1pt; }
-        .entry-tech { font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #555; margin-bottom: 1pt; font-style: italic; }
+        .entry-date { font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #555; white-space: nowrap; }
+        .entry-subtitle { font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #666; margin-bottom: 0.8pt; }
+        .entry-tech { font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #555; margin-bottom: 0.8pt; font-style: italic; }
 
         ul.bullets {
             list-style: none;
@@ -119,12 +119,12 @@
         }
 
         ul.bullets li {
-            padding-left: 10pt;
+            padding-left: 9pt;
             position: relative;
-            font-size: 8.5pt;
-            margin-bottom: 0.3pt;
+            font-size: 8.2pt;
+            margin-bottom: 0.2pt;
             color: #222;
-            line-height: 1.2;
+            line-height: 1.16;
         }
 
         ul.bullets li::before {
@@ -132,30 +132,30 @@
             position: absolute;
             left: 0;
             color: #555;
-            font-size: 8pt;
+            font-size: 7.5pt;
         }
 
         .skills-grid {
             display: grid;
-            grid-template-columns: 90pt 1fr;
-            row-gap: 1pt;
-            font-size: 8.5pt;
-            line-height: 1.15;
+            grid-template-columns: 88pt 1fr;
+            row-gap: 0.8pt;
+            font-size: 8.2pt;
+            line-height: 1.13;
         }
 
         .skills-label { font-weight: 600; color: #333; }
         .skills-value { color: #222; }
 
         .summary-text {
-            font-size: 9pt;
+            font-size: 8.8pt;
             color: #222;
             text-align: justify;
-            line-height: 1.22;
+            line-height: 1.18;
         }
 
         .project-link {
             font-family: 'Inter', sans-serif;
-            font-size: 7.5pt;
+            font-size: 7.2pt;
             color: #555;
         }
     </style>
@@ -177,17 +177,21 @@
                 <span class="sep">&middot;</span>
                 <a href="https://leetcode.com/u/vantaris/">LeetCode</a>
                 <span class="sep">&middot;</span>
+                <a href="https://scholar.google.com/citations?user=K6k6CfcAAAAJ&hl=en">Google Scholar</a>
+                <span class="sep">&middot;</span>
+                <a href="https://orcid.org/0009-0008-0687-5963">ORCID</a>
+                <span class="sep">&middot;</span>
                 <a href="https://devansh.qzz.io">devansh.qzz.io</a>
             </div>
             <div class="highlights-line">
-                284K+ transactions &middot; ROC-AUC 0.9851 &middot; 102-test OCR compliance pipeline &middot; First-author manuscript under review (IEEE Access)
+                Published at IEEE InterSys 2026 &middot; First-author manuscript under review (IEEE Access) &middot; 284K+ transactions &middot; ROC-AUC 0.9851
             </div>
         </div>
 
         <div class="section">
             <div class="section-title">Summary</div>
             <div class="summary-text">
-                B.Tech CSE student at Bennett University (CGPA 8.75) with hands-on experience in backend engineering, asynchronous task pipelines, and applied machine learning. First-author of a fraud detection research paper (284K+ transactions, ROC-AUC 0.9851) under review at IEEE Access; developer of production-grade compliance scanning and cryptographic pipelines using FastAPI, PostgreSQL, and Redis. Co-authored published book; IEEE BU Chairperson leading 100+ members.
+                B.Tech CSE student at Bennett University (CGPA 8.75) with hands-on experience in backend engineering, asynchronous task pipelines, and applied machine learning. Co-author of published IEEE conference paper on computer-vision pose estimation for gait analysis (InterSys 2026); first-author of fraud decisioning paper (284K+ transactions, ROC-AUC 0.9851) under review at IEEE Access. Developer of production-grade compliance scanning and cryptographic pipelines using FastAPI, PostgreSQL, and Redis. Co-authored published book; IEEE BU Chairperson.
             </div>
         </div>
 
@@ -208,7 +212,16 @@
         </div>
 
         <div class="section">
-            <div class="section-title">Experience</div>
+            <div class="section-title">Experience &amp; Research</div>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Undergraduate Research &nbsp;&middot; <span class="company">&nbsp;Bennett University</span></span>
+                    <span class="entry-date">2025 &ndash; 2026</span>
+                </div>
+                <ul class="bullets">
+                    <li>Co-authored methodological review on camera-based pose estimation for neurodegenerative gait monitoring (IEEE InterSys 2026); led comparative analysis and literature synthesis, structuring vision-based kinematic methods into an evaluation framework.</li>
+                </ul>
+            </div>
             <div class="entry">
                 <div class="entry-header">
                     <span class="entry-title">Software Developer Intern &nbsp;&middot; <span class="company">&nbsp;BuildIt Service</span></span>
@@ -303,10 +316,11 @@
         <div class="section">
             <div class="section-title">Publications &amp; Certifications</div>
             <ul class="bullets" style="margin-top: 0.5pt;">
+                <li style="font-size: 8.5pt;"><strong>"From Signals to Skeletons: A Methodological Perspective on Pose-Estimation-Based Gait Analysis for Neurodegenerative Diseases"</strong> &mdash; D. Sethi, R. Golash, A. Goyal, M. Singh, <u>Devansh Kumar</u> | <em>IEEE InterSys 2026</em> (IEEE Doc ID: 11565413).</li>
                 <li style="font-size: 8.5pt;"><strong>"Knowing When Not to Decide: Uncertainty Framework for Credit Card Fraud Detection"</strong> &mdash; First Author | Under Review, IEEE Access (2026).</li>
                 <li style="font-size: 8.5pt;"><strong>Simply Universe</strong> &mdash; Co-authored book | Published by Pothi Publications.</li>
                 <li style="font-size: 8.5pt;"><strong>IBM Machine Learning Professional Certificate</strong> &mdash; IBM | Feb 2026 | Credential: TYJU31W22CSJ</li>
-                <li style="font-size: 8.5pt;"><strong>FastAPI &amp; Backend Development Specialization</strong> &mdash; Packt / Coursera | Mar 2026</li>
+                <li style="font-size: 8.5pt;"><strong>FastAPI &amp; Backend Development Specialization</strong> &mdash; Packt / Coursera | Mar 2026 | REST APIs &middot; PostgreSQL &middot; Docker &middot; AWS</li>
             </ul>
         </div>
 
