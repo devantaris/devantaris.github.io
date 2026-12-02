@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Devansh Kumar - Resume</title>
+    <title>Devansh Kumar - Resume (Style 1: Classic Academic)</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
 
@@ -13,13 +13,15 @@
 
         body {
             font-family: 'EB Garamond', 'Georgia', serif;
-            font-size: 8.8pt;
-            line-height: 1.16;
+            font-size: 8.95pt;
+            line-height: 1.17;
             color: #1a1a1a;
             background: #f0f0f0;
             -webkit-print-color-adjust: exact;
             print-color-adjust: exact;
         }
+
+        sup { font-size: 65%; vertical-align: super; line-height: 0; }
 
         .page {
             width: 210mm;
@@ -27,13 +29,13 @@
             max-height: 297mm;
             margin: 0 auto;
             background: #ffffff;
-            padding: 5mm 12mm 2mm 12mm;
+            padding: 9mm 13mm 9mm 13mm;
             overflow: hidden;
         }
 
         @media print {
             body { background: #fff; }
-            .page { margin: 0; padding: 4.5mm 11mm 2mm 11mm; box-shadow: none; }
+            .page { margin: 0; padding: 9mm 13mm 9mm 13mm; box-shadow: none; }
         }
 
         @media screen {
@@ -42,51 +44,44 @@
 
         .header {
             text-align: center;
-            padding-bottom: 2pt;
+            padding-bottom: 3pt;
             border-bottom: 1.1pt solid #1a1a1a;
-            margin-bottom: 2.5pt;
+            margin-bottom: 3.5pt;
         }
 
         .header h1 {
             font-family: 'EB Garamond', serif;
-            font-size: 16.5pt;
+            font-size: 16.8pt;
             font-weight: 700;
             letter-spacing: 2.2pt;
             text-transform: uppercase;
             color: #111;
-            margin-bottom: 1.5pt;
+            margin-bottom: 1.8pt;
         }
 
         .contact-line {
             font-family: 'Inter', sans-serif;
-            font-size: 7.2pt;
+            font-size: 7.3pt;
             color: #444;
-            letter-spacing: 0.2pt;
+            letter-spacing: 0.15pt;
         }
 
         .contact-line a { color: #444; text-decoration: none; }
+        .contact-line a:hover { text-decoration: underline; }
         .contact-line .sep { margin: 0 2.5pt; color: #999; }
 
-        .highlights-line {
-            font-family: 'Inter', sans-serif;
-            font-size: 7.2pt;
-            color: #555;
-            margin-top: 1.2pt;
-            font-weight: 500;
-        }
-
-        .section { margin-bottom: 2pt; }
+        .section { margin-bottom: 4.2pt; }
 
         .section-title {
             font-family: 'EB Garamond', serif;
-            font-size: 9.2pt;
+            font-size: 9.4pt;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1.3pt;
             color: #1a1a1a;
             border-bottom: 0.6pt solid #888;
             padding-bottom: 0.8pt;
-            margin-bottom: 2pt;
+            margin-bottom: 2.4pt;
         }
 
         .edu-row {
@@ -96,10 +91,10 @@
         }
 
         .edu-school { font-weight: 600; font-size: 9.2pt; }
-        .edu-date { font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #555; white-space: nowrap; }
-        .edu-detail { font-size: 8.8pt; color: #333; margin-bottom: 0.5pt; }
+        .edu-date { font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #555; white-space: nowrap; }
+        .edu-detail { font-size: 8.65pt; color: #333; margin-bottom: 0.8pt; }
 
-        .entry { margin-bottom: 2pt; }
+        .entry { margin-bottom: 2.8pt; }
 
         .entry-header {
             display: flex;
@@ -107,11 +102,11 @@
             align-items: baseline;
         }
 
-        .entry-title { font-weight: 700; font-size: 9.2pt; }
+        .entry-title { font-weight: 700; font-size: 9.1pt; }
         .entry-title .company { font-weight: 500; }
-        .entry-date { font-family: 'Inter', sans-serif; font-size: 7.8pt; color: #555; white-space: nowrap; }
-        .entry-subtitle { font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #666; margin-bottom: 0.8pt; }
-        .entry-tech { font-family: 'Inter', sans-serif; font-size: 7.2pt; color: #555; margin-bottom: 0.8pt; font-style: italic; }
+        .entry-date { font-family: 'Inter', sans-serif; font-size: 7.45pt; color: #555; white-space: nowrap; }
+        .entry-subtitle { font-family: 'Inter', sans-serif; font-size: 7.1pt; color: #666; margin-bottom: 0.5pt; }
+        .entry-tech { font-family: 'Inter', sans-serif; font-size: 7.1pt; color: #555; margin-bottom: 0.8pt; font-style: italic; }
 
         ul.bullets {
             list-style: none;
@@ -121,10 +116,10 @@
         ul.bullets li {
             padding-left: 9pt;
             position: relative;
-            font-size: 8.2pt;
-            margin-bottom: 0.2pt;
+            font-size: 8.35pt;
+            margin-bottom: 0.8pt;
             color: #222;
-            line-height: 1.16;
+            line-height: 1.18;
         }
 
         ul.bullets li::before {
@@ -132,34 +127,38 @@
             position: absolute;
             left: 0;
             color: #555;
-            font-size: 7.5pt;
+            font-size: 7.3pt;
         }
 
         .skills-grid {
             display: grid;
-            grid-template-columns: 88pt 1fr;
-            row-gap: 0.8pt;
-            font-size: 8.2pt;
-            line-height: 1.13;
+            grid-template-columns: 95pt 1fr;
+            row-gap: 1.1pt;
+            font-size: 8.3pt;
+            line-height: 1.15;
         }
 
         .skills-label { font-weight: 600; color: #333; }
         .skills-value { color: #222; }
 
         .summary-text {
-            font-size: 8.8pt;
+            font-size: 8.75pt;
             color: #222;
             text-align: justify;
-            line-height: 1.18;
+            line-height: 1.17;
         }
 
         .project-link {
             font-family: 'Inter', sans-serif;
-            font-size: 7.2pt;
+            font-size: 7.25pt;
             color: #555;
+            white-space: nowrap;
         }
+
+        .project-link a { color: #555; text-decoration: none; }
+        .project-link a:hover { text-decoration: underline; }
     </style>
-<base target="_blank">
+    <base target="_blank">
 </head>
 <body>
     <div class="page">
@@ -177,21 +176,20 @@
                 <span class="sep">&middot;</span>
                 <a href="https://leetcode.com/u/vantaris/">LeetCode</a>
                 <span class="sep">&middot;</span>
-                <a href="https://scholar.google.com/citations?user=K6k6CfcAAAAJ&hl=en">Google Scholar</a>
+                <a href="https://www.codechef.com/users/s24cseu0828">CodeChef</a>
+                <span class="sep">&middot;</span>
+                <a href="https://scholar.google.com/citations?user=K6k6CfcAAAAJ&hl=en">Scholar</a>
                 <span class="sep">&middot;</span>
                 <a href="https://orcid.org/0009-0008-0687-5963">ORCID</a>
                 <span class="sep">&middot;</span>
                 <a href="https://devansh.qzz.io">devansh.qzz.io</a>
-            </div>
-            <div class="highlights-line">
-                Published at IEEE InterSys 2026 &middot; First-author manuscript under review (IEEE Access) &middot; 284K+ transactions &middot; ROC-AUC 0.9851
             </div>
         </div>
 
         <div class="section">
             <div class="section-title">Summary</div>
             <div class="summary-text">
-                B.Tech CSE student at Bennett University (CGPA 8.75) with hands-on experience in backend engineering, asynchronous task pipelines, and applied machine learning. Co-author of published IEEE conference paper on computer-vision pose estimation for gait analysis (InterSys 2026); first-author of fraud decisioning paper (284K+ transactions, ROC-AUC 0.9851) under review at IEEE Access. Developer of production-grade compliance scanning and cryptographic pipelines using FastAPI, PostgreSQL, and Redis. Co-authored published book; IEEE BU Chairperson.
+                B.Tech CSE student at Bennett University (CGPA 8.75) specializing in backend engineering, distributed systems, and applied ML/LLM pipelines. Co-author of published IEEE conference paper on pose estimation for gait analysis (InterSys 2026); first-author of fraud decisioning paper (284K+ transactions, ROC-AUC 0.9851) under review. Builder of sovereign multi-tenant RAG systems, reward-aligned LLMs, and cryptographic pipelines using FastAPI, PostgreSQL, and Redis. Co-authored published book; Ex-IEEE BU Chairperson.
             </div>
         </div>
 
@@ -201,9 +199,7 @@
                 <span class="edu-school">Bennett University, Greater Noida</span>
                 <span class="edu-date">Aug 2024 &ndash; Aug 2028</span>
             </div>
-            <div class="edu-detail">B.Tech &ndash; Computer Science &amp; Engineering &nbsp;|&nbsp; CGPA: 8.75 / 10.0</div>
-            <div class="edu-detail" style="font-size: 8pt; color: #555;">Coursework: DSA, OOP, DBMS, OS, Computer Networks, Software Engineering</div>
-            <div style="height: 1.5pt;"></div>
+            <div class="edu-detail">B.Tech &ndash; Computer Science &amp; Engineering &nbsp;|&nbsp; CGPA: 8.75 / 10.0 &nbsp;&middot;&nbsp; <span style="font-size: 8.4pt; color: #555;">Coursework: DSA, OOP, DBMS, OS, Computer Networks, Software Engineering</span></div>
             <div class="edu-row">
                 <span class="edu-school">Sunbeam School Varuna, Varanasi</span>
                 <span class="edu-date">2016 &ndash; 2023</span>
@@ -224,10 +220,9 @@
             </div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">Software Developer Intern &nbsp;&middot; <span class="company">&nbsp;BuildIt Service</span></span>
-                    <span class="entry-date">Mar 2026 &ndash; Present</span>
+                    <span class="entry-title">Software Engineer Intern &nbsp;&middot; <span class="company">&nbsp;BuildIt</span></span>
+                    <span class="entry-date">Mar 2026 &ndash; Jul 2026 &middot; Noida</span>
                 </div>
-                <div class="entry-subtitle">Gurugram, Haryana</div>
                 <ul class="bullets">
                     <li>Built lead generation automation pipelines and REST API integrations processing 500+ leads/week; developed internal dashboards with SQL-driven analytics using Python; shipped client-facing web apps across agile sprint cycles.</li>
                 </ul>
@@ -235,20 +230,19 @@
             <div class="entry">
                 <div class="entry-header">
                     <span class="entry-title">Application Developer (Flutter) &nbsp;&middot; <span class="company">&nbsp;Raahi</span></span>
-                    <span class="entry-date">Oct 2025 &ndash; Mar 2026</span>
+                    <span class="entry-date">Oct 2025 &ndash; Dec 2025 &middot; Noida</span>
                 </div>
-                <div class="entry-subtitle">Noida, Uttar Pradesh</div>
                 <ul class="bullets">
-                    <li>Worked with an engineering team to build and launch a cross-platform mobile app (iOS, Android, Web) using Flutter and BLoC; implemented secure authentication and SQLite local persistence across 4+ agile sprint releases.</li>
+                    <li>Built and launched a cross-platform mobile app (iOS, Android, Web) using Flutter and BLoC with an engineering team; implemented secure authentication and SQLite local persistence across 4+ agile sprint releases.</li>
                 </ul>
             </div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">Chairperson &nbsp;&middot; <span class="company">&nbsp;IEEE Student Branch, Bennett University</span></span>
-                    <span class="entry-date">Sep 2025 &ndash; Present</span>
+                    <span class="entry-title">Former Chairperson &nbsp;&middot; <span class="company">&nbsp;IEEE Student Branch, Bennett University</span></span>
+                    <span class="entry-date">Sep 2025 &ndash; Aug 2026</span>
                 </div>
                 <ul class="bullets">
-                    <li>Lead 100+ member branch; secured &#8377;1.48L+ in sponsorships; organised Global AI Summit 2.0 (3,000&ndash;4,000+ attendees) and Triverse 3.0 (600+ participants). Led branch to 3rd place &mdash; IEEE UP Section Best Emerging Student Branch Award 2025.</li>
+                    <li>Led 100+ member branch; secured &#8377;1.48L+ in sponsorships; organised Global AI Summit 2.0 (3,000&ndash;4,000+ attendees) and Triverse 3.0 (600+ participants). Led branch to 3rd place &mdash; IEEE UP Section Best Emerging Student Branch Award 2025.</li>
                 </ul>
             </div>
         </div>
@@ -257,38 +251,46 @@
             <div class="section-title">Projects</div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">SatyaLabel &mdash; Legal Metrology Label Compliance Scanner</span>
-                    <span class="project-link">GitHub</span>
+                    <span class="entry-title">MARI &mdash; Multi-Axis Risk Intelligence Fraud Decision Engine</span>
+                    <span class="project-link">Feb 2026 &ndash; Apr 2026 &nbsp;|&nbsp; <a href="https://mari-alpha.vercel.app">Live</a> &middot; <a href="https://github.com/devantaris/mari">GitHub</a></span>
                 </div>
-                <div class="entry-tech">Python &middot; FastAPI &middot; Tesseract + EasyOCR &middot; OpenCV &middot; Celery + Redis &middot; PostgreSQL 16 + PostGIS &middot; SQLAlchemy 2.0 async &middot; ReportLab &middot; Docker &middot; 102 tests</div>
+                <div class="entry-tech">Python &middot; FastAPI &middot; XGBoost Ensemble &middot; Isolation Forest &middot; SVM &middot; Dempster-Shafer &middot; SHAP &middot; Docker &middot; Railway</div>
                 <ul class="bullets">
-                    <li>Built a camera-scan compliance checker for packaged-commodity labels under the Legal Metrology (Packaged Commodities) Rules, 2011: dual-engine OCR (Tesseract primary, confidence-triggered EasyOCR fallback below 0.60), OpenCV pre-processing (deskew, de-glare, perspective correction), and extraction of 10 mandatory declarations with per-field confidence scores.</li>
-                    <li>Engineered an explainable rule engine where every verdict cites the specific violated rule (e.g. Rule 6(1)(f)), with cross-field validation (e.g. Best-Before must postdate Manufacture) and court-ready PDF evidence reports embedding scan photos via ReportLab.</li>
-                    <li>Shipped async scan pipeline (Celery + Redis, 202-accepted + polling), geo-tagged scan persistence on PostGIS with GiST-indexed violation heatmaps, JWT auth with citizen/inspector/admin roles, and CI-backed Docker Compose deployment.</li>
+                    <li>Architected a 2D Risk &times; Uncertainty routing matrix over 5-model bootstrap XGBoost risk, ensemble disagreement, and Isolation Forest novelty producing 5 actionable states; achieved <strong>0.9851 ROC-AUC</strong> on <strong>284,807 transactions</strong> and <strong>74.4% Brier score reduction</strong> via isotonic calibration.</li>
+                    <li>Eliminated manual review across 4 versions via PCA-space SVM second-opinion (16.07% abstentions cleared), Dempster-Shafer fusion (44.44% escalations automated), and SHAP deferral &mdash; reaching a 100% automated decision lifecycle with zero false auto-blocks on FastAPI + Railway.</li>
                 </ul>
             </div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">CryptoFlow &mdash; Multimodal Medical Data Encryption &amp; Cross-Modal Integrity Binding</span>
-                    <span class="project-link">github.com/devantaris/cryptoflow</span>
+                    <span class="entry-title">CryptoFlow &mdash; Multimodal Medical Data Encryption &amp; Integrity Binding</span>
+                    <span class="project-link">Aug 2026 &ndash; Sep 2026 &nbsp;|&nbsp; <a href="https://github.com/devantaris/cryptoflow">GitHub</a></span>
                 </div>
                 <div class="entry-tech">Python &middot; AES-256-GCM &middot; HMAC-SHA-256 &middot; RSA-OAEP &middot; Dempster-Shafer &middot; Deep Evidential Learning &middot; Typer CLI &middot; pytest (76)</div>
                 <ul class="bullets">
-                    <li>Engineered a 6-stage cryptographic pipeline for multimodal patient bundles (DICOM, radiology reports, EHR metadata) achieving 120+ MB/s encryption, 130+ MB/s decryption at &lt;0.1% storage overhead; custom binary container format with cross-modal HMAC-SHA-256 binding that blocks cross-patient splicing attacks per-file integrity checks cannot detect.</li>
-                    <li>Designed a novel pre-encryption uncertainty quantification stage comparing Dempster-Shafer Theory vs Deep Evidential Learning head-to-head (Shannon entropy, size, and magic-byte features), cryptographically embedded in the bundle manifest so receivers know source-data trustworthiness at decryption time (3ms overhead).</li>
-                    <li>Formalized security under a Dolev-Yao adversary model with a 2<sup>-256</sup> binding-hash invariant; empirically validated 100% defense across 7 attack vectors (bit flip, intra/cross-bundle swap, truncation, injection, manifest forgery, key mismatch); RSA-OAEP hybrid key encapsulation for out-of-band key transit.</li>
+                    <li>Engineered a 6-stage cryptographic pipeline and custom binary container format for multimodal medical bundles (DICOM, radiology reports, EHR), achieving <strong>120+ MB/s encryption</strong> and <strong>130+ MB/s decryption</strong> (&lt;0.1% overhead) with cross-modal HMAC-SHA-256 binding blocking splicing attacks.</li>
+                    <li>Designed a pre-encryption uncertainty stage comparing Dempster-Shafer vs Deep Evidential Learning (3ms overhead) and formalized security under a Dolev-Yao model (2<sup>-256</sup> binding invariant, <strong>100% defense across 7 attack vectors</strong>, <strong>76 tests</strong>) with RSA-OAEP key encapsulation.</li>
                 </ul>
             </div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">MARI &mdash; Multi-Axis Risk Intelligence Fraud Decision Engine</span>
-                    <span class="project-link">mari-alpha.vercel.app | GitHub</span>
+                    <span class="entry-title">LegalIQ &mdash; Sovereign Multi-Tenant Legal Document Intelligence Engine</span>
+                    <span class="project-link">Oct 2026 &ndash; Nov 2026 &nbsp;|&nbsp; <a href="https://github.com/devantaris/Ai-Legal-Document-Intelligence-System">GitHub</a></span>
                 </div>
-                <div class="entry-tech">Python &middot; FastAPI &middot; XGBoost Ensemble &middot; Isolation Forest &middot; SVM &middot; Dempster-Shafer &middot; SHAP &middot; Docker &middot; Railway &middot; React + TypeScript</div>
+                <div class="entry-tech">Python 3.12 &middot; FastAPI &middot; PostgreSQL 16 (pgvector HNSW + GIN BM25) &middot; Redis &middot; Ollama / vLLM &middot; NLI &middot; python-docx &middot; S3 &middot; pytest (80)</div>
                 <ul class="bullets">
-                    <li>Architected a 2D Risk &times; Uncertainty routing matrix over three independent axes &mdash; 5-model bootstrap XGBoost ensemble risk, ensemble disagreement (epistemic uncertainty), and Isolation Forest novelty &mdash; producing 5 actionable states (APPROVE, STEP_UP_AUTH, ESCALATE_INVEST, DECLINE, ABSTAIN) instead of a single fraud score; ROC-AUC 0.9851 on 284,807 transactions.</li>
-                    <li>Progressively eliminated human review across 4 versions: SVM second-opinion in PCA space (clears 16.07% of abstentions), Dempster-Shafer evidence fusion with conflict-factor thresholding (automates 44.44% of escalations), and SHAP-backed structured deferral &mdash; reaching a 100% automated decision lifecycle with zero false auto-blocks on legitimate transactions.</li>
-                    <li>Integrated cost-aware decisioning (expected-loss and net-utility returned per transaction) and isotonic calibration (74.4% Brier score reduction); deployed as a FastAPI middleware API on Railway with a React dashboard on Vercel.</li>
+                    <li>Built a sovereign multi-tenant legal RAG backend combining <code>bge-m3</code> pgvector HNSW and PostgreSQL BM25 via Reciprocal Rank Fusion; benchmarked on Stanford <strong>LegalBench-RAG</strong> with <strong>+69.4% Recall@1</strong> (14.4% vs 8.5%), <strong>+44.8% Recall@8</strong> (46.2% vs 31.9%), and <strong>0.284 MRR</strong> (+30.3%).</li>
+                    <li>Implemented a sentence-level NLI citation entailment guard blocking numeric hallucinations, Redis async ingestion workers with SSE streaming, 5-tier RBAC + SOC 2-ready audit logs, AES-256/S3 storage, and native OpenXML <code>.docx</code> Track Changes redline export (<strong>80 tests</strong>).</li>
+                </ul>
+            </div>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Vivek &mdash; Explainable &amp; Reward-Aligned Multilingual Hate Speech Detection</span>
+                    <span class="project-link">Oct 2026 &ndash; Nov 2026 &nbsp;|&nbsp; <a href="https://github.com/devantaris/vivek">github.com/devantaris/vivek</a></span>
+                </div>
+                <div class="entry-tech">Python &middot; PyTorch &middot; Qwen2.5-1.5B (LoRA) &middot; GRPO / DPO &middot; Google MuRIL &middot; FastAPI &middot; Gradio &middot; Ruff &middot; pytest (101)</div>
+                <ul class="bullets">
+                    <li>Built a dual-stack moderation pipeline pairing subword TF-IDF and Google MuRIL with a fine-tuned <strong>Qwen2.5-1.5B LoRA</strong> LLM aligned via multi-objective GRPO/DPO rewards, lifting Romanized Hinglish accuracy from <strong>55.0% to 90.0%</strong> (<strong>0.952 Calibrated Macro-F1</strong>).</li>
+                    <li>Reduced demographic false positives across 7 protected groups, lifting BPSN fairness AUC by up to <strong>+0.270</strong> across 29 HateCheck attack vectors; shipped a FastAPI service (<strong>&lt;65ms latency</strong>) with zero-leak PII sanitization and <strong>101 passing tests</strong>.</li>
                 </ul>
             </div>
         </div>
@@ -296,31 +298,34 @@
         <div class="section">
             <div class="section-title">Technical Skills</div>
             <div class="skills-grid">
-                <span class="skills-label">Backend &amp; Systems</span>
-                <span class="skills-value">FastAPI, Node.js, Express, REST API Design, Celery, Redis, Docker, Docker Compose, Async I/O, SQLAlchemy 2.0</span>
-                <span class="skills-label">Databases</span>
-                <span class="skills-value">PostgreSQL, PostGIS, Redis, SQLite, Supabase</span>
                 <span class="skills-label">Languages</span>
                 <span class="skills-value">Python, Java, C/C++, SQL, TypeScript, Dart</span>
-                <span class="skills-label">ML &amp; CV</span>
-                <span class="skills-value">XGBoost, Scikit-Learn, SHAP, Isolation Forest, Dempster-Shafer Theory, Deep Evidential Learning, Tesseract, EasyOCR</span>
-                <span class="skills-label">Frameworks</span>
-                <span class="skills-value">React, Next.js, Flutter, Electron</span>
-                <span class="skills-label">Security</span>
-                <span class="skills-value">AES-256-GCM, HMAC, RSA-OAEP, JWT (RS256), Threat Modeling (Dolev-Yao)</span>
-                <span class="skills-label">DevOps / Tools</span>
-                <span class="skills-value">Git, GitHub Actions, CI/CD, Linux, Railway, Vercel, ReportLab</span>
+                <span class="skills-label">Backend &amp; Systems</span>
+                <span class="skills-value">FastAPI, Node.js, Express, REST API Design, Celery, Redis, Async I/O, SQLAlchemy 2.0, Pydantic v2, SSE</span>
+                <span class="skills-label">Databases &amp; Search</span>
+                <span class="skills-value">PostgreSQL, pgvector (HNSW), PostGIS, Full-Text BM25, Redis, SQLite, Supabase</span>
+                <span class="skills-label">AI, LLMs &amp; NLP</span>
+                <span class="skills-value">PyTorch, LoRA / PEFT (Qwen2.5), GRPO / DPO Alignment, Google MuRIL, RAG, NLI Entailment, Ollama, vLLM</span>
+                <span class="skills-label">ML &amp; Data Science</span>
+                <span class="skills-value">XGBoost, Scikit-Learn, SHAP, Isolation Forest, Dempster-Shafer Theory, Deep Evidential Learning</span>
+                <span class="skills-label">Security &amp; Auth</span>
+                <span class="skills-value">AES-256-GCM, HMAC-SHA-256, RSA-OAEP, JWT (RS256), Argon2, RBAC, Threat Modeling (Dolev-Yao)</span>
+                <span class="skills-label">Cloud &amp; DevOps</span>
+                <span class="skills-value">Docker, Docker Compose, Kubernetes, MLflow, AWS (S3, Cloud &amp; Security), Git, GitHub Actions CI/CD, Linux, Railway</span>
+                <span class="skills-label">Problem Solving</span>
+                <span class="skills-value">CodeChef (2&starf;, Peak 1453, Div 3), LeetCode (Contest Rating 1500)</span>
             </div>
         </div>
 
-        <div class="section">
+        <div class="section" style="margin-bottom: 0;">
             <div class="section-title">Publications &amp; Certifications</div>
-            <ul class="bullets" style="margin-top: 0.5pt;">
-                <li style="font-size: 8.5pt;"><strong>"From Signals to Skeletons: A Methodological Perspective on Pose-Estimation-Based Gait Analysis for Neurodegenerative Diseases"</strong> &mdash; D. Sethi, R. Golash, A. Goyal, M. Singh, <u>Devansh Kumar</u> | <em>IEEE InterSys 2026</em> (IEEE Doc ID: 11565413).</li>
-                <li style="font-size: 8.5pt;"><strong>"Knowing When Not to Decide: Uncertainty Framework for Credit Card Fraud Detection"</strong> &mdash; First Author | Under Review, IEEE Access (2026).</li>
-                <li style="font-size: 8.5pt;"><strong>Simply Universe</strong> &mdash; Co-authored book | Published by Pothi Publications.</li>
-                <li style="font-size: 8.5pt;"><strong>IBM Machine Learning Professional Certificate</strong> &mdash; IBM | Feb 2026 | Credential: TYJU31W22CSJ</li>
-                <li style="font-size: 8.5pt;"><strong>FastAPI &amp; Backend Development Specialization</strong> &mdash; Packt / Coursera | Mar 2026 | REST APIs &middot; PostgreSQL &middot; Docker &middot; AWS</li>
+            <ul class="bullets" style="margin-top: 1pt;">
+                <li><strong>"From Signals to Skeletons: A Methodological Perspective on Pose-Estimation-Based Gait Analysis for Neurodegenerative Diseases"</strong> &mdash; D. Sethi, R. Golash, A. Goyal, M. Singh, <u>Devansh Kumar</u> | <em>IEEE InterSys 2026</em> (IEEE Doc ID: 11565413).</li>
+                <li><strong>"Knowing When Not to Decide: Uncertainty Framework for Credit Card Fraud Detection"</strong> &mdash; First Author | Under Review.</li>
+                <li><strong>Simply Universe</strong> &mdash; Co-authored book | Published by Pothi Publications.</li>
+                <li><strong>Machine Learning Specialization</strong> &mdash; Stanford Online &amp; DeepLearning.AI | Oct 2026 &nbsp;&bull;&nbsp; <strong>IBM Machine Learning Professional Certificate</strong> &mdash; IBM | Feb 2026 (<code>TYJU31W22CSJ</code>)</li>
+                <li><strong>Microsoft AI &amp; ML Engineering Professional Certificate</strong> &mdash; Microsoft | Oct 2026 &nbsp;&bull;&nbsp; <strong>FastAPI &amp; Backend Development Specialization</strong> &mdash; Packt / Coursera | Mar 2026</li>
+                <li><strong>AWS Academy Graduate</strong> &mdash; Generative AI Foundations (Sep 2026), Cloud Foundations &amp; Cloud Security Foundations (Feb 2026)</li>
             </ul>
         </div>
 
