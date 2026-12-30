@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Devansh Kumar - Resume (Style 1: Classic Academic)</title>
+    <title>Devansh Kumar - Resume</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
 
@@ -13,8 +13,8 @@
 
         body {
             font-family: 'EB Garamond', 'Georgia', serif;
-            font-size: 8.95pt;
-            line-height: 1.17;
+            font-size: 8.85pt;
+            line-height: 1.15;
             color: #1a1a1a;
             background: #f0f0f0;
             -webkit-print-color-adjust: exact;
@@ -29,13 +29,13 @@
             max-height: 297mm;
             margin: 0 auto;
             background: #ffffff;
-            padding: 9mm 13mm 9mm 13mm;
+            padding: 8mm 13mm 7.5mm 13mm;
             overflow: hidden;
         }
 
         @media print {
             body { background: #fff; }
-            .page { margin: 0; padding: 9mm 13mm 9mm 13mm; box-shadow: none; }
+            .page { margin: 0; padding: 8mm 13mm 7.5mm 13mm; box-shadow: none; }
         }
 
         @media screen {
@@ -44,24 +44,24 @@
 
         .header {
             text-align: center;
-            padding-bottom: 3pt;
+            padding-bottom: 2.8pt;
             border-bottom: 1.1pt solid #1a1a1a;
-            margin-bottom: 3.5pt;
+            margin-bottom: 3.2pt;
         }
 
         .header h1 {
             font-family: 'EB Garamond', serif;
-            font-size: 16.8pt;
+            font-size: 16.6pt;
             font-weight: 700;
             letter-spacing: 2.2pt;
             text-transform: uppercase;
             color: #111;
-            margin-bottom: 1.8pt;
+            margin-bottom: 1.6pt;
         }
 
         .contact-line {
             font-family: 'Inter', sans-serif;
-            font-size: 7.3pt;
+            font-size: 7.25pt;
             color: #444;
             letter-spacing: 0.15pt;
         }
@@ -70,18 +70,19 @@
         .contact-line a:hover { text-decoration: underline; }
         .contact-line .sep { margin: 0 2.5pt; color: #999; }
 
-        .section { margin-bottom: 4.2pt; }
+        .section { margin-bottom: 3.4pt; }
+        .section:last-child { margin-bottom: 0; }
 
         .section-title {
             font-family: 'EB Garamond', serif;
-            font-size: 9.4pt;
+            font-size: 9.2pt;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1.3pt;
             color: #1a1a1a;
             border-bottom: 0.6pt solid #888;
-            padding-bottom: 0.8pt;
-            margin-bottom: 2.4pt;
+            padding-bottom: 0.7pt;
+            margin-bottom: 2pt;
         }
 
         .edu-row {
@@ -90,11 +91,12 @@
             align-items: baseline;
         }
 
-        .edu-school { font-weight: 600; font-size: 9.2pt; }
-        .edu-date { font-family: 'Inter', sans-serif; font-size: 7.5pt; color: #555; white-space: nowrap; }
-        .edu-detail { font-size: 8.65pt; color: #333; margin-bottom: 0.8pt; }
+        .edu-school { font-weight: 600; font-size: 9.05pt; }
+        .edu-date { font-family: 'Inter', sans-serif; font-size: 7.4pt; color: #555; white-space: nowrap; }
+        .edu-detail { font-size: 8.5pt; color: #333; margin-bottom: 0.6pt; }
 
-        .entry { margin-bottom: 2.8pt; }
+        .entry { margin-bottom: 2.2pt; }
+        .entry:last-child { margin-bottom: 0; }
 
         .entry-header {
             display: flex;
@@ -102,11 +104,10 @@
             align-items: baseline;
         }
 
-        .entry-title { font-weight: 700; font-size: 9.1pt; }
+        .entry-title { font-weight: 700; font-size: 9pt; }
         .entry-title .company { font-weight: 500; }
-        .entry-date { font-family: 'Inter', sans-serif; font-size: 7.45pt; color: #555; white-space: nowrap; }
-        .entry-subtitle { font-family: 'Inter', sans-serif; font-size: 7.1pt; color: #666; margin-bottom: 0.5pt; }
-        .entry-tech { font-family: 'Inter', sans-serif; font-size: 7.1pt; color: #555; margin-bottom: 0.8pt; font-style: italic; }
+        .entry-date { font-family: 'Inter', sans-serif; font-size: 7.35pt; color: #555; white-space: nowrap; }
+        .entry-tech { font-family: 'Inter', sans-serif; font-size: 7pt; color: #555; margin-bottom: 0.6pt; font-style: italic; }
 
         ul.bullets {
             list-style: none;
@@ -114,12 +115,12 @@
         }
 
         ul.bullets li {
-            padding-left: 9pt;
+            padding-left: 8.5pt;
             position: relative;
-            font-size: 8.35pt;
-            margin-bottom: 0.8pt;
+            font-size: 8.2pt;
+            margin-bottom: 0.5pt;
             color: #222;
-            line-height: 1.18;
+            line-height: 1.14;
         }
 
         ul.bullets li::before {
@@ -127,30 +128,30 @@
             position: absolute;
             left: 0;
             color: #555;
-            font-size: 7.3pt;
+            font-size: 7.2pt;
         }
 
         .skills-grid {
             display: grid;
-            grid-template-columns: 95pt 1fr;
-            row-gap: 1.1pt;
-            font-size: 8.3pt;
-            line-height: 1.15;
+            grid-template-columns: 98pt 1fr;
+            row-gap: 0.85pt;
+            font-size: 8.15pt;
+            line-height: 1.13;
         }
 
         .skills-label { font-weight: 600; color: #333; }
         .skills-value { color: #222; }
 
         .summary-text {
-            font-size: 8.75pt;
+            font-size: 8.55pt;
             color: #222;
             text-align: justify;
-            line-height: 1.17;
+            line-height: 1.14;
         }
 
         .project-link {
             font-family: 'Inter', sans-serif;
-            font-size: 7.25pt;
+            font-size: 7.15pt;
             color: #555;
             white-space: nowrap;
         }
@@ -189,7 +190,7 @@
         <div class="section">
             <div class="section-title">Summary</div>
             <div class="summary-text">
-                B.Tech CSE student at Bennett University (CGPA 8.75) specializing in backend engineering, distributed systems, and applied ML/LLM pipelines. Co-author of published IEEE conference paper on pose estimation for gait analysis (InterSys 2026); first-author of fraud decisioning paper (284K+ transactions, ROC-AUC 0.9851) under review. Builder of sovereign multi-tenant RAG systems, reward-aligned LLMs, and cryptographic pipelines using FastAPI, PostgreSQL, and Redis. Co-authored published book; Ex-IEEE BU Chairperson.
+                B.Tech CSE student at Bennett University (CGPA 8.75) who builds systems where correctness is measurable: a Java/Spring payment switch whose double-entry ledger invariants held across ~48,000 payments, a calibrated fraud decisioning engine at 0.9851 ROC-AUC over 284,807 transactions, and a sovereign multi-tenant RAG backend that beats published LegalBench-RAG baselines. Two engineering internships shipping production Python backends, client-facing web apps, and cross-platform Flutter releases. Co-author of a published IEEE conference paper (InterSys 2026) and first author of a fraud-decisioning manuscript under review; co-authored a published book; former IEEE BU Chairperson.
             </div>
         </div>
 
@@ -199,7 +200,7 @@
                 <span class="edu-school">Bennett University, Greater Noida</span>
                 <span class="edu-date">Aug 2024 &ndash; Aug 2028</span>
             </div>
-            <div class="edu-detail">B.Tech &ndash; Computer Science &amp; Engineering &nbsp;|&nbsp; CGPA: 8.75 / 10.0 &nbsp;&middot;&nbsp; <span style="font-size: 8.4pt; color: #555;">Coursework: DSA, OOP, DBMS, OS, Computer Networks, Software Engineering</span></div>
+            <div class="edu-detail">B.Tech &ndash; Computer Science &amp; Engineering &nbsp;|&nbsp; CGPA: 8.75 / 10.0 &nbsp;&middot;&nbsp; <span style="font-size: 8.25pt; color: #555;">Coursework: DSA, OOP, DBMS, OS, Computer Networks, Software Engineering</span></div>
             <div class="edu-row">
                 <span class="edu-school">Sunbeam School Varuna, Varanasi</span>
                 <span class="edu-date">2016 &ndash; 2023</span>
@@ -208,16 +209,7 @@
         </div>
 
         <div class="section">
-            <div class="section-title">Experience &amp; Research</div>
-            <div class="entry">
-                <div class="entry-header">
-                    <span class="entry-title">Undergraduate Research &nbsp;&middot; <span class="company">&nbsp;Bennett University</span></span>
-                    <span class="entry-date">2025 &ndash; 2026</span>
-                </div>
-                <ul class="bullets">
-                    <li>Co-authored methodological review on camera-based pose estimation for neurodegenerative gait monitoring (IEEE InterSys 2026); led comparative analysis and literature synthesis, structuring vision-based kinematic methods into an evaluation framework.</li>
-                </ul>
-            </div>
+            <div class="section-title">Experience &amp; Leadership</div>
             <div class="entry">
                 <div class="entry-header">
                     <span class="entry-title">Software Engineer Intern &nbsp;&middot; <span class="company">&nbsp;BuildIt</span></span>
@@ -242,13 +234,24 @@
                     <span class="entry-date">Sep 2025 &ndash; Aug 2026</span>
                 </div>
                 <ul class="bullets">
-                    <li>Led 100+ member branch; secured &#8377;1.48L+ in sponsorships; organised Global AI Summit 2.0 (3,000&ndash;4,000+ attendees) and Triverse 3.0 (600+ participants). Led branch to 3rd place &mdash; IEEE UP Section Best Emerging Student Branch Award 2025.</li>
+                    <li>Led 100+ member branch; secured &#8377;1.48L+ sponsorships; organised Global AI Summit 2.0 (3,000+ attendees) &amp; Triverse 3.0 (600+); ranked 3rd in IEEE UP Section Best Emerging Branch Award 2025.</li>
                 </ul>
             </div>
         </div>
 
         <div class="section">
             <div class="section-title">Projects</div>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">LedgerSwitch &mdash; Payment Switch with Double-Entry Ledger &amp; Multi-PSP Failover</span>
+                    <span class="project-link">Dec 2026 &nbsp;|&nbsp; <a href="https://ledger-switch.vercel.app">Live</a> &middot; <a href="https://github.com/devantaris/Ledger-Switch">GitHub</a></span>
+                </div>
+                <div class="entry-tech">Java 21 &middot; Spring Boot 3.5 &middot; PostgreSQL 16 &middot; Apache Kafka &middot; Redis &middot; Resilience4j &middot; Flyway &middot; Testcontainers &middot; jqwik &middot; k6 &middot; Prometheus / Grafana &middot; OpenTelemetry</div>
+                <ul class="bullets">
+                    <li>Built a payment switch routing transactions across 3 PSPs on an append-only double-entry ledger (<code>BIGINT</code> minor units), where balanced journals are enforced by deferred <code>COMMIT</code> triggers that reject unbalanced writes even when the service layer is bypassed; sustained <strong>147 TPS</strong> (p99 1.83s, 0% errors) with every ledger invariant holding across <strong>~48,000 payments</strong>.</li>
+                    <li>Engineered exactly-once money movement under failure: Postgres-backed idempotency keys (<strong>100 concurrent requests &rarr; 1 charge</strong>), an UNKNOWN state that refuses failover on ambiguous PSP timeouts, a transactional outbox to Kafka, HMAC-signed webhook inbox dedup, and settlement reconciliation &mdash; proven by <strong>62 tests</strong> across Testcontainers, jqwik property-based runs, and Toxiproxy network chaos.</li>
+                </ul>
+            </div>
             <div class="entry">
                 <div class="entry-header">
                     <span class="entry-title">MARI &mdash; Multi-Axis Risk Intelligence Fraud Decision Engine</span>
@@ -262,30 +265,19 @@
             </div>
             <div class="entry">
                 <div class="entry-header">
-                    <span class="entry-title">CryptoFlow &mdash; Multimodal Medical Data Encryption &amp; Integrity Binding</span>
-                    <span class="project-link">Aug 2026 &ndash; Sep 2026 &nbsp;|&nbsp; <a href="https://github.com/devantaris/cryptoflow">GitHub</a></span>
-                </div>
-                <div class="entry-tech">Python &middot; AES-256-GCM &middot; HMAC-SHA-256 &middot; RSA-OAEP &middot; Dempster-Shafer &middot; Deep Evidential Learning &middot; Typer CLI &middot; pytest (76)</div>
-                <ul class="bullets">
-                    <li>Engineered a 6-stage cryptographic pipeline and custom binary container format for multimodal medical bundles (DICOM, radiology reports, EHR), achieving <strong>120+ MB/s encryption</strong> and <strong>130+ MB/s decryption</strong> (&lt;0.1% overhead) with cross-modal HMAC-SHA-256 binding blocking splicing attacks.</li>
-                    <li>Designed a pre-encryption uncertainty stage comparing Dempster-Shafer vs Deep Evidential Learning (3ms overhead) and formalized security under a Dolev-Yao model (2<sup>-256</sup> binding invariant, <strong>100% defense across 7 attack vectors</strong>, <strong>76 tests</strong>) with RSA-OAEP key encapsulation.</li>
-                </ul>
-            </div>
-            <div class="entry">
-                <div class="entry-header">
                     <span class="entry-title">LegalIQ &mdash; Sovereign Multi-Tenant Legal Document Intelligence Engine</span>
                     <span class="project-link">Oct 2026 &ndash; Nov 2026 &nbsp;|&nbsp; <a href="https://github.com/devantaris/Ai-Legal-Document-Intelligence-System">GitHub</a></span>
                 </div>
-                <div class="entry-tech">Python 3.12 &middot; FastAPI &middot; PostgreSQL 16 (pgvector HNSW + GIN BM25) &middot; Redis &middot; Ollama / vLLM &middot; NLI &middot; python-docx &middot; S3 &middot; pytest (80)</div>
+                <div class="entry-tech">Python 3.12 &middot; FastAPI &middot; PostgreSQL 16 (pgvector HNSW + GIN full-text) &middot; Redis &middot; Ollama / vLLM &middot; NLI &middot; python-docx &middot; S3 &middot; pytest (80)</div>
                 <ul class="bullets">
-                    <li>Built a sovereign multi-tenant legal RAG backend combining <code>bge-m3</code> pgvector HNSW and PostgreSQL BM25 via Reciprocal Rank Fusion; benchmarked on Stanford <strong>LegalBench-RAG</strong> with <strong>+69.4% Recall@1</strong> (14.4% vs 8.5%), <strong>+44.8% Recall@8</strong> (46.2% vs 31.9%), and <strong>0.284 MRR</strong> (+30.3%).</li>
+                    <li>Built a sovereign multi-tenant legal RAG backend combining pgvector HNSW and PostgreSQL full-text search via Reciprocal Rank Fusion; benchmarked against published <strong>LegalBench-RAG</strong> baselines with <strong>+69.4% Recall@1</strong> (14.4% vs 8.5%) and <strong>+44.8% Recall@8</strong> (46.2% vs 31.9%), reported with 95% bootstrap confidence intervals over 2,000 resamples.</li>
                     <li>Implemented a sentence-level NLI citation entailment guard blocking numeric hallucinations, Redis async ingestion workers with SSE streaming, 5-tier RBAC + SOC 2-ready audit logs, AES-256/S3 storage, and native OpenXML <code>.docx</code> Track Changes redline export (<strong>80 tests</strong>).</li>
                 </ul>
             </div>
             <div class="entry">
                 <div class="entry-header">
                     <span class="entry-title">Vivek &mdash; Explainable &amp; Reward-Aligned Multilingual Hate Speech Detection</span>
-                    <span class="project-link">Oct 2026 &ndash; Nov 2026 &nbsp;|&nbsp; <a href="https://github.com/devantaris/vivek">github.com/devantaris/vivek</a></span>
+                    <span class="project-link">Oct 2026 &ndash; Nov 2026 &nbsp;|&nbsp; <a href="https://github.com/devantaris/vivek">GitHub</a></span>
                 </div>
                 <div class="entry-tech">Python &middot; PyTorch &middot; Qwen2.5-1.5B (LoRA) &middot; GRPO / DPO &middot; Google MuRIL &middot; FastAPI &middot; Gradio &middot; Ruff &middot; pytest (101)</div>
                 <ul class="bullets">
@@ -301,25 +293,25 @@
                 <span class="skills-label">Languages</span>
                 <span class="skills-value">Python, Java, C/C++, SQL, TypeScript, Dart</span>
                 <span class="skills-label">Backend &amp; Systems</span>
-                <span class="skills-value">FastAPI, Node.js, Express, REST API Design, Celery, Redis, Async I/O, SQLAlchemy 2.0, Pydantic v2, SSE</span>
+                <span class="skills-value">FastAPI, Spring Boot 3, Node.js, Express, REST APIs, Celery, Redis, Kafka, Async I/O, SQLAlchemy 2.0, Pydantic v2</span>
+                <span class="skills-label">Distributed Systems</span>
+                <span class="skills-value">Apache Kafka, Transactional Outbox, Idempotency Keys, Exactly-Once Semantics, Circuit Breakers (Resilience4j), Double-Entry Ledgers</span>
                 <span class="skills-label">Databases &amp; Search</span>
-                <span class="skills-value">PostgreSQL, pgvector (HNSW), PostGIS, Full-Text BM25, Redis, SQLite, Supabase</span>
-                <span class="skills-label">AI, LLMs &amp; NLP</span>
-                <span class="skills-value">PyTorch, LoRA / PEFT (Qwen2.5), GRPO / DPO Alignment, Google MuRIL, RAG, NLI Entailment, Ollama, vLLM</span>
-                <span class="skills-label">ML &amp; Data Science</span>
-                <span class="skills-value">XGBoost, Scikit-Learn, SHAP, Isolation Forest, Dempster-Shafer Theory, Deep Evidential Learning</span>
+                <span class="skills-value">PostgreSQL, pgvector (HNSW), PostGIS, PostgreSQL Full-Text Search, Redis, SQLite, Supabase</span>
+                <span class="skills-label">AI, LLMs &amp; ML</span>
+                <span class="skills-value">PyTorch, LoRA / PEFT (Qwen2.5), GRPO / DPO, MuRIL, RAG, NLI, Ollama, vLLM, XGBoost, SHAP, Isolation Forest, Dempster-Shafer</span>
                 <span class="skills-label">Security &amp; Auth</span>
-                <span class="skills-value">AES-256-GCM, HMAC-SHA-256, RSA-OAEP, JWT (RS256), Argon2, RBAC, Threat Modeling (Dolev-Yao)</span>
-                <span class="skills-label">Cloud &amp; DevOps</span>
-                <span class="skills-value">Docker, Docker Compose, Kubernetes, MLflow, AWS (S3, Cloud &amp; Security), Git, GitHub Actions CI/CD, Linux, Railway</span>
+                <span class="skills-value">AES-256-GCM, HMAC-SHA-256, RSA-OAEP, JWT (RS256), Argon2, 5-Tier RBAC, SOC 2 Audit Logging</span>
+                <span class="skills-label">Cloud, DevOps &amp; QA</span>
+                <span class="skills-value">Docker, Docker Compose, Kubernetes, AWS (S3, Cloud &amp; Security), GitHub Actions CI, Testcontainers, jqwik, k6, pytest, Prometheus / Grafana</span>
                 <span class="skills-label">Problem Solving</span>
-                <span class="skills-value">CodeChef (2&starf;, Peak 1453, Div 3), LeetCode (Contest Rating 1500)</span>
+                <span class="skills-value">CodeChef (2&starf;, Peak 1453, Div 3), LeetCode &amp; CodeChef (100+ problems solved)</span>
             </div>
         </div>
 
-        <div class="section" style="margin-bottom: 0;">
+        <div class="section">
             <div class="section-title">Publications &amp; Certifications</div>
-            <ul class="bullets" style="margin-top: 1pt;">
+            <ul class="bullets" style="margin-top: 0.8pt;">
                 <li><strong>"From Signals to Skeletons: A Methodological Perspective on Pose-Estimation-Based Gait Analysis for Neurodegenerative Diseases"</strong> &mdash; D. Sethi, R. Golash, A. Goyal, M. Singh, <u>Devansh Kumar</u> | <em>IEEE InterSys 2026</em> (IEEE Doc ID: 11565413).</li>
                 <li><strong>"Knowing When Not to Decide: Uncertainty Framework for Credit Card Fraud Detection"</strong> &mdash; First Author | Under Review.</li>
                 <li><strong>Simply Universe</strong> &mdash; Co-authored book | Published by Pothi Publications.</li>
